@@ -129,8 +129,8 @@
     .sm-audio_title,
     .sm-audio_subtitle {
         color: #14090d !important;
-        font-family: "Arial Narrow", Impact, sans-serif !important;
-        font-weight: 900 !important;
+        font-family: "LocalMorfin", "Arial Narrow", Impact, sans-serif !important;
+        font-weight: 400 !important;
         letter-spacing: 1px !important;
         line-height: .88 !important;
         text-transform: uppercase;
@@ -138,7 +138,7 @@
     }
 
     .sm-audio_title {
-        font-size: 51px !important;
+        font-size: 56px !important;
         order: 1 !important;
         text-align: center !important;
         white-space: nowrap;
@@ -222,7 +222,7 @@
 
     .sm-audio_subtitle-container {
         align-items: center !important;
-        display: flex !important;
+        display: none !important;
         gap: 28px !important;
         justify-content: center !important;
         margin-top: 31px !important;
@@ -411,7 +411,7 @@
         }
 
         .sm-audio_title {
-            font-size: 39px !important;
+            font-size: 42px !important;
             letter-spacing: 0 !important;
         }
 
@@ -462,6 +462,7 @@
         }
 
         .sm-audio_subtitle-container {
+            display: none !important;
             gap: 18px !important;
             margin-top: 20px !important;
         }
@@ -1910,14 +1911,14 @@
         <div class="sm-container">
             <div class="sm-section__text">
                 <h2 class="sm-title item-animation item-aleft" data-sm-text="LOCATION_TITLE" title="где сбор?">где сбор?</h2>
-                <div class="sm-text item-animation item-aright" data-sm-text="LOCATION_TEXT_1" title="подскакивай вовремя! Торжество пройдёт в легендарном месте — ресторане «Руки вверх». Это не просто ресторан, а настоящая капсула времени!">подскакивай вовремя! Торжество пройдёт в легендарном месте — ресторане «Руки вверх». Это не просто ресторан, а настоящая капсула времени!</div>
+                <div class="sm-text item-animation item-aright" data-sm-text="LOCATION_TEXT_1" title="подскакивай вовремя! Торжество пройдёт в легендарном месте — (место). Это не просто ресторан, а настоящая капсула времени!">подскакивай вовремя! Торжество пройдёт в легендарном месте — ресторане «Руки вверх». Это не просто ресторан, а настоящая капсула времени!</div>
                 <div class="sm-text red-text">
                     <div class="sm-location-decor"></div>
                     <svg class="item-animation item-aleft" width="21" height="25" viewBox="0 0 21 25" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M10.4677 24.9987L9.7416 24.3763C8.74058 23.5381 0 15.9894 0 10.4677C0 4.68657 4.68657 0 10.4677 0C16.2489 0 20.9354 4.68657 20.9354 10.4677C20.9354 15.9895 12.1949 23.5381 11.198 24.3804L10.4677 24.9987ZM10.4677 2.26343C5.93877 2.26855 2.2686 5.93872 2.26348 10.4677C2.26348 13.9365 7.64102 19.4779 10.4677 22.0142C13.2945 19.4769 18.672 13.9323 18.672 10.4677C18.6668 5.93872 14.9967 2.2686 10.4677 2.26343Z" fill="#B10302"></path>
                         <path d="M10.4677 14.615C8.17607 14.615 6.31836 12.7573 6.31836 10.4657C6.31836 8.17412 8.17607 6.31641 10.4677 6.31641C12.7593 6.31641 14.617 8.17412 14.617 10.4657C14.617 12.7573 12.7593 14.615 10.4677 14.615ZM10.4677 8.39102C9.32187 8.39102 8.39302 9.31987 8.39302 10.4657C8.39302 11.6115 9.32187 12.5403 10.4677 12.5403C11.6135 12.5403 12.5423 11.6115 12.5423 10.4657C12.5423 9.31987 11.6135 8.39102 10.4677 8.39102Z" fill="#B10302"></path>
                     </svg>
-                    <div class="item-animation item-aleft" data-sm-text="LOCATION_ADDRESS" title="г. москва, ресторан «Руки ВВерх!» Тверская ул., д. 22">г. москва, ресторан «Руки ВВерх!» Тверская ул., д. 22</div>
+                    <div class="item-animation item-aleft" data-sm-text="LOCATION_ADDRESS" title="г. москва, ресторан «Пример тут» Петропаловская ул., д. 22">г. москва, ресторан «Пример тут» Петропаловская ул., д. 22</div>
                 </div>
                 <div class="sm-text item-animation item-aright" data-sm-text="LOCATION_TEXT_2" title="Если заблудишься — спроси у прохожих Или отправь нам сообщение на пейджер">Если заблудишься — спроси у прохожих Или отправь нам сообщение на пейджер</div>
             </div>
@@ -1952,7 +1953,7 @@
 
                 <div class="sm-timing-text item-animation item-aright">
                     <div class="sm-timing__item__time sm-title-font" data-sm-text="TIMING_3_0" title="13:30">13:30</div>
-                    <div class="sm-timing__item__title sm-text-font red-text" data-sm-text="TIMING_3_1" title="банкет в ресторане «Руки ВВерх»">банкет в ресторане «Руки ВВерх»</div>
+                    <div class="sm-timing__item__title sm-text-font red-text" data-sm-text="TIMING_3_1" title="банкет в ресторане «Пример»">банкет в ресторане «Пример»</div>
                     <div class="sm-timing-decor-3"></div>
                 </div>
 
